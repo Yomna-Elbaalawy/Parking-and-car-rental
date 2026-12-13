@@ -1,6 +1,6 @@
 # Parking and Car Rental System
 
-A MATLAB command-line application that combines a small parking-space service with a car-rental workflow. The project demonstrates menu-driven interaction, account sign-in and registration, spreadsheet-backed records, parking availability checks, rental pricing, and basic MATLAB charting.
+A MATLAB command-line app for parking-space management and car rental. It uses console menus, Excel-backed records, parking availability checks, rental pricing, and MATLAB charting.
 
 ## Features
 
@@ -18,7 +18,7 @@ A MATLAB command-line application that combines a small parking-space service wi
 ```text
 Parking-and-car-rental/
 ├── README.md
-└── matlap project/
+└── matlab_project/
     ├── Main.m
     ├── Parking.m
     ├── UserOptions.m
@@ -30,8 +30,6 @@ Parking-and-car-rental/
     ├── information.xlsx
     └── main_app.m
 ```
-
-> The source directory is named `matlap project` in the repository; the spelling and space are retained from the original project files.
 
 ## Requirements
 
@@ -46,7 +44,7 @@ Spreadsheet function behavior can vary by MATLAB release and operating system. S
 2. Change the current folder to the project source directory:
 
    ```matlab
-   cd('matlap project')
+   cd('matlab_project')
    ```
 
 3. Start the main menu:
@@ -62,10 +60,9 @@ Use the interactive prompts to select the administrator or user path, then choos
 - `Data.xlsx` stores user and administrator login records, along with parking-space data.
 - `information.xlsx` contains car-model and driver/rate information used by the rental flow.
 
-The application reads and writes these workbooks at runtime. Use non-sensitive test data when running or demonstrating the project, and do not use real account passwords in spreadsheet-backed sample records.
+The app reads and writes these workbooks while it runs. Use non-sensitive test data for demos; do not store real account passwords in the spreadsheets.
 
-## Current implementation notes
+## Implementation notes
 
-- The application is organized as MATLAB functions and uses console input/output for its menus.
-- Rental and parking data are stored in Excel workbooks rather than a database.
-- The repository currently does not include an automated test suite or a GUI-based interface.
+- The menus use console input and output.
+- Parking, account, vehicle, and rate data are stored in Excel workbooks.
